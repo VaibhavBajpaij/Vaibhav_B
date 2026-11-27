@@ -15,16 +15,32 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Founder & Software Developer</h4>
-                <h5>CB Dev Studio</h5>
+                <h4>Open Source Contributor</h4>
+                <h5>Astro, PostHog, Grafana, Mongoose, OWASP</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
+              8+ merged upstream pull requests across major production
+              ecosystems—resolving state-isolation bugs in PostHog, React 18
+              StrictMode crashes in Grafana, HTTP 429 rate-limiting in OWASP,
+              Cloudflare dev prerendering in Astro, and active PRs in Google
+              Flutter &amp; Meta Jest.
+            </p>
+          </div>
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
+                <h4>Founder & Software Developer</h4>
+                <h5>CB Dev Studio</h5>
+              </div>
+              <h3>2025–26</h3>
+            </div>
+            <p>
               Founded CB Dev Studio, architecting flagship Android app Alarm
               Breaker (Google ML Kit posture & rep-counting, MVVM, Room SQLite)
-              for Google Play Store alongside 4+ full-stack client web platforms
-              with CI/CD & Docker.
+              for Google Play Store alongside Food Intelligence OCR, AI Action
+              Engine, and AI ATS Resume Screener.
             </p>
           </div>
           <div className="career-info-box">

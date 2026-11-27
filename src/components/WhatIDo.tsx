@@ -90,16 +90,18 @@ const WhatIDo = () => {
               <h3>FRONTEND</h3>
               <h4>Building Interactive UIs</h4>
               <p>
-                Crafting responsive, accessible interfaces with React.js and
-                modern web technologies. Focused on performance, clean design,
-                and cross-browser compatibility.
+                Crafting responsive, accessible interfaces with React, Next.js 15,
+                TypeScript, and Flutter. Focused on performance, state isolation,
+                and clean cross-platform architecture.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
+                <div className="what-tags">TypeScript</div>
                 <div className="what-tags">React.js</div>
+                <div className="what-tags">Next.js 15</div>
+                <div className="what-tags">Flutter / Dart</div>
                 <div className="what-tags">JavaScript</div>
-                <div className="what-tags">HTML5</div>
-                <div className="what-tags">CSS3</div>
+                <div className="what-tags">HTML5 / CSS3</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -126,22 +128,22 @@ const WhatIDo = () => {
               <h3>BACKEND & AI</h3>
               <h4>APIs, ML & Data Systems</h4>
               <p>
-                Building REST APIs and full-stack applications using Node.js,
-                Django, and Flask. Integrating ML models with TensorFlow and
-                OpenCV for real-world AI solutions.
+                Building scalable REST APIs and applied AI pipelines using
+                FastAPI, Node.js, and Python. Integrating PaddleOCR, Gemini
+                models, and SQLite/MongoDB for production systems.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
+                <div className="what-tags">Python</div>
+                <div className="what-tags">FastAPI</div>
                 <div className="what-tags">Node.js</div>
                 <div className="what-tags">Express.js</div>
-                <div className="what-tags">Django</div>
-                <div className="what-tags">Python</div>
-                <div className="what-tags">MySQL</div>
+                <div className="what-tags">PaddleOCR</div>
+                <div className="what-tags">Gemini API</div>
+                <div className="what-tags">MongoDB</div>
                 <div className="what-tags">SQLite</div>
+                <div className="what-tags">Docker</div>
                 <div className="what-tags">REST APIs</div>
-                <div className="what-tags">TensorFlow</div>
-                <div className="what-tags">Spring</div>
-                <div className="what-tags">DSA</div>
               </div>
               <div className="what-arrow"></div>
             </div>

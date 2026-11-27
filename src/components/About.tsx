@@ -6,13 +6,13 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Full-Stack Software Engineer, Android Developer, and Founder of CB Dev
-          Studio (B.Tech IT, NIET Greater Noida 2026, 7.97 CGPA) with hands-on
-          experience across backend systems, applied AI/LLMs, and native mobile
-          apps. Previously Post-Training LLM / AI Engineer Intern at Ethara AI.
-          Skilled in Java, Python, Kotlin, TypeScript, React.js, Spring Boot,
-          FastAPI, Node.js, Android Jetpack, Google ML Kit, PaddleOCR, and
-          Docker, with 357+ LeetCode solutions synced on GitHub.
+          Full-Stack Software Engineer, Android/Flutter Developer, and
+          Open-Source Contributor with merged production PRs in{" "}
+          <strong>Astro, PostHog, Grafana Labs, Automattic (Mongoose), and OWASP</strong>.
+          Founder of CB Dev Studio (live Google Play app Alarm Breaker) and
+          former Post-Training LLM / AI Engineer Intern at Ethara AI. Skilled in
+          TypeScript, Next.js 15, React, Python, FastAPI, Flutter/Dart,
+          Node.js, PaddleOCR, and Docker, backed by 357+ LeetCode solutions.
         </p>
       </div>
     </div>
